@@ -1,0 +1,9 @@
+.gradle
+.DS_Store
+/.idea/*
+!/.idea/file.template.settings.xml
+!/.idea/fileTemplates/
+.kotlin/
+src/**/*.txt
+build
+local.properties
