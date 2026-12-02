@@ -21,4 +21,8 @@ fun String.md5() = BigInteger(1, MessageDigest.getInstance("MD5").digest(toByteA
 fun Any?.println() = println(this)
 fun Any?.print() = print(this)
 
+fun Any?.print(s: String) {
+    println("$s: {$this}")
+}
+
 fun Int.toDayString(): String = String.format("%02d", this)
